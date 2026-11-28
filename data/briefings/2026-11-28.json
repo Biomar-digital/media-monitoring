@@ -1,27 +1,20 @@
 {
   "date": "2026-11-28",
-  "generated_at": "2026-11-28T08:07:17+00:00",
-  "counts_24h": {
-    "Mowi Feed": 1,
-    "Skretting": 1
-  },
+  "generated_at": "2026-11-28T20:19:00+00:00",
+  "counts_24h": {},
   "counts_prev_7d": {
-    "BioMar": 17,
-    "Skretting": 5,
+    "BioMar": 13,
+    "Skretting": 6,
     "Cargill Aqua Nutrition": 2,
+    "Mowi Feed": 1,
     "Vitapro": 1,
     "De Heus": 1
   },
   "headline": "No new BioMar coverage in the last 24 hours.",
   "summary": "Tone of BioMar coverage: 0 positive, 0 neutral, 0 negative. Automated summary. Set ANTHROPIC_API_KEY to get a written briefing.",
   "brand": [],
-  "competitors": [
-    "Mowi Feed: 1 mentions",
-    "Skretting: 1 mentions"
-  ],
+  "competitors": [],
   "watch": [],
-  "cite": [
-    "0adaee17498c8c03"
-  ],
+  "cite": [],
   "method": "automatic"
 }
