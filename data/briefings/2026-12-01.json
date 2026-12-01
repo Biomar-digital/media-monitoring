@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T02:21:13+00:00",
+  "counts_24h": {
+    "Cargill Aqua Nutrition": 1,
+    "BioMar": 1
+  },
+  "counts_prev_7d": {
+    "BioMar": 11,
+    "Skretting": 6,
+    "Cargill Aqua Nutrition": 2,
+    "Mowi Feed": 1,
+    "Vitapro": 1,
+    "De Heus": 1
+  },
+  "headline": "1 BioMar mentions in the last 24 hours (7-day daily average 1.6).",
+  "summary": "Tone of BioMar coverage: 0 positive, 1 neutral, 0 negative. Automated summary. Set ANTHROPIC_API_KEY to get a written briefing.",
+  "brand": [
+    "Ampliación de BioMar en Ecuador: inaugura la primera fase en su planta de alimento para camarón"
+  ],
+  "competitors": [
+    "Cargill Aqua Nutrition: 1 mentions"
+  ],
+  "watch": [],
+  "cite": [
+    "00b9391601959683"
+  ],
+  "method": "automatic"
+}
