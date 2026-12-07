@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T08:26:38+00:00",
+  "counts_24h": {},
+  "counts_prev_7d": {
+    "BioMar": 11,
+    "Cargill Aqua Nutrition": 2,
+    "Vitapro": 1
+  },
+  "headline": "No new BioMar coverage in the last 24 hours.",
+  "summary": "Tone of BioMar coverage: 0 positive, 0 neutral, 0 negative. Automated summary. Set ANTHROPIC_API_KEY to get a written briefing.",
+  "brand": [],
+  "competitors": [],
+  "watch": [],
+  "cite": [],
+  "method": "automatic"
+}
