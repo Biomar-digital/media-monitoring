@@ -1,23 +1,24 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T02:14:42+00:00",
+  "generated_at": "2026-12-08T18:44:23+00:00",
   "counts_24h": {
-    "BioMar": 1
+    "BioMar": 2
   },
   "counts_prev_7d": {
     "BioMar": 11,
-    "Cargill Aqua Nutrition": 2,
+    "Cargill Aqua Nutrition": 1,
     "Vitapro": 1
   },
-  "headline": "1 BioMar mentions in the last 24 hours (7-day daily average 1.6).",
-  "summary": "Tone of BioMar coverage: 0 positive, 1 neutral, 0 negative. Automated summary. Set ANTHROPIC_API_KEY to get a written briefing.",
+  "headline": "2 BioMar mentions in the last 24 hours (7-day daily average 1.6).",
+  "summary": "Tone of BioMar coverage: 1 positive, 1 neutral, 0 negative. Automated summary. Set ANTHROPIC_API_KEY to get a written briefing.",
   "brand": [
+    "BioMar acquires shrimp growth, pond performance tech firms",
     "Biomars AQ1 sikrer sig to teknologivirksomheder"
   ],
   "competitors": [],
   "watch": [],
   "cite": [
-    "dffb76533c3ffd3e"
+    "80c342ebe1f0bc12"
   ],
   "method": "automatic"
 }
