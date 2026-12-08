@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T02:14:42+00:00",
+  "counts_24h": {
+    "BioMar": 1
+  },
+  "counts_prev_7d": {
+    "BioMar": 11,
+    "Cargill Aqua Nutrition": 2,
+    "Vitapro": 1
+  },
+  "headline": "1 BioMar mentions in the last 24 hours (7-day daily average 1.6).",
+  "summary": "Tone of BioMar coverage: 0 positive, 1 neutral, 0 negative. Automated summary. Set ANTHROPIC_API_KEY to get a written briefing.",
+  "brand": [
+    "Biomars AQ1 sikrer sig to teknologivirksomheder"
+  ],
+  "competitors": [],
+  "watch": [],
+  "cite": [
+    "dffb76533c3ffd3e"
+  ],
+  "method": "automatic"
+}
