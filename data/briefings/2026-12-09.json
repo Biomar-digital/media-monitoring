@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T11:37:44+00:00",
+  "counts_24h": {
+    "BioMar": 1,
+    "Skretting": 1,
+    "Vitapro": 1,
+    "Aller Aqua": 1
+  },
+  "counts_prev_7d": {
+    "BioMar": 12,
+    "Cargill Aqua Nutrition": 1
+  },
+  "headline": "1 BioMar mentions in the last 24 hours (7-day daily average 1.7).",
+  "summary": "Tone of BioMar coverage: 0 positive, 1 neutral, 0 negative. Automated summary. Set ANTHROPIC_API_KEY to get a written briefing.",
+  "brand": [
+    "Skretting and BioMar join forces on salmon feed supply at NASF 2027"
+  ],
+  "competitors": [
+    "Skretting: 1 mentions",
+    "Vitapro: 1 mentions",
+    "Aller Aqua: 1 mentions"
+  ],
+  "watch": [],
+  "cite": [
+    "199079a49e6bcdbd"
+  ],
+  "method": "automatic"
+}
