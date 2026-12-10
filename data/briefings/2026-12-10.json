@@ -1,30 +1,26 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T03:16:38+00:00",
+  "generated_at": "2026-12-10T22:58:20+00:00",
   "counts_24h": {
-    "Vitapro": 3,
-    "BioMar": 3,
+    "Aller Aqua": 3,
+    "Vitapro": 2
+  },
+  "counts_prev_7d": {
+    "BioMar": 12,
+    "Vitapro": 2,
     "Aller Aqua": 2,
     "Skretting": 1
   },
-  "counts_prev_7d": {
-    "BioMar": 11
-  },
-  "headline": "3 BioMar mentions in the last 24 hours (7-day daily average 1.6).",
-  "summary": "Tone of BioMar coverage: 0 positive, 3 neutral, 0 negative. Automated summary. Set ANTHROPIC_API_KEY to get a written briefing.",
-  "brand": [
-    "BioMar's AQ1 buys two shrimp-tech firms to bundle farm data",
-    "Skretting and BioMar join forces on salmon feed supply at NASF 2027",
-    "BioMar subsidiary AQ1 acquires PondVision, SmartCycle from Kampi"
-  ],
+  "headline": "No new BioMar coverage in the last 24 hours.",
+  "summary": "Tone of BioMar coverage: 0 positive, 0 neutral, 0 negative. Automated summary. Set ANTHROPIC_API_KEY to get a written briefing.",
+  "brand": [],
   "competitors": [
-    "Vitapro: 3 mentions",
-    "Aller Aqua: 2 mentions",
-    "Skretting: 1 mentions"
+    "Aller Aqua: 3 mentions",
+    "Vitapro: 2 mentions"
   ],
   "watch": [],
   "cite": [
-    "148cf22766b803e8"
+    "091de258edfa47ba"
   ],
   "method": "automatic"
 }
