@@ -1,22 +1,22 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T13:23:04+00:00",
+  "generated_at": "2026-12-17T22:20:02+00:00",
   "counts_24h": {
     "Skretting": 4,
-    "Aller Aqua": 2
+    "Aller Aqua": 1
   },
   "counts_prev_7d": {
-    "Skretting": 10,
-    "Aller Aqua": 5,
+    "Skretting": 11,
+    "Aller Aqua": 6,
     "Vitapro": 2,
-    "BioMar": 2
+    "BioMar": 1
   },
   "headline": "No new BioMar coverage in the last 24 hours.",
   "summary": "Tone of BioMar coverage: 0 positive, 0 neutral, 0 negative. Automated summary. Set ANTHROPIC_API_KEY to get a written briefing.",
   "brand": [],
   "competitors": [
     "Skretting: 4 mentions",
-    "Aller Aqua: 2 mentions"
+    "Aller Aqua: 1 mentions"
   ],
   "watch": [],
   "cite": [
