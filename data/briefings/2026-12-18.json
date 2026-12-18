@@ -1,26 +1,32 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T13:02:48+00:00",
+  "generated_at": "2026-12-18T22:19:07+00:00",
   "counts_24h": {
-    "Skretting": 2,
-    "BioMar": 1
+    "BioMar": 13,
+    "Skretting": 7,
+    "Vitapro": 1
   },
   "counts_prev_7d": {
-    "Skretting": 14,
-    "Aller Aqua": 6,
+    "Skretting": 15,
+    "Aller Aqua": 4,
     "BioMar": 1
   },
-  "headline": "1 BioMar mentions in the last 24 hours (7-day daily average 0.1).",
-  "summary": "Tone of BioMar coverage: 0 positive, 1 neutral, 0 negative. Automated summary. Set ANTHROPIC_API_KEY to get a written briefing.",
+  "headline": "13 BioMar mentions in the last 24 hours (7-day daily average 0.1).",
+  "summary": "Tone of BioMar coverage: 0 positive, 12 neutral, 1 negative. Automated summary. Set ANTHROPIC_API_KEY to get a written briefing.",
   "brand": [
-    "Patagonic RAS 2026: conectando el conocimiento global con la salmonicultura chilena"
+    "Aktieselskabet Schouw & Co. Faces DKK 119M Fine in BioMar Chile Case",
+    "Skretting y Biomar: TLDC sanciona con multa de 42,5 millones de dólares a dos productoras de alimentos para salmones por colusión",
+    "Un tribunal impone a BioMar Chile una multa de unos 119 millones DKK en un caso de competencia, según Schouw & Co."
   ],
   "competitors": [
-    "Skretting: 2 mentions"
+    "Skretting: 7 mentions",
+    "Vitapro: 1 mentions"
   ],
-  "watch": [],
+  "watch": [
+    "Aktieselskabet Schouw & Co. Faces DKK 119M Fine in BioMar Chile Case"
+  ],
   "cite": [
-    "e2dd83501f78f92b"
+    "7917b5c75210ef86"
   ],
   "method": "automatic"
 }
