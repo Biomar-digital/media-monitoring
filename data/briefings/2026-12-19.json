@@ -1,32 +1,30 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T12:26:54+00:00",
+  "generated_at": "2026-12-19T17:22:58+00:00",
   "counts_24h": {
-    "BioMar": 12,
-    "Skretting": 7,
+    "BioMar": 5,
+    "Skretting": 5,
     "Vitapro": 1
   },
   "counts_prev_7d": {
-    "Skretting": 14,
-    "Aller Aqua": 4,
-    "BioMar": 2
+    "Skretting": 17,
+    "BioMar": 10,
+    "Aller Aqua": 4
   },
-  "headline": "12 BioMar mentions in the last 24 hours (7-day daily average 0.3).",
-  "summary": "Tone of BioMar coverage: 0 positive, 11 neutral, 1 negative. Automated summary. Set ANTHROPIC_API_KEY to get a written briefing.",
+  "headline": "5 BioMar mentions in the last 24 hours (7-day daily average 1.4).",
+  "summary": "Tone of BioMar coverage: 0 positive, 5 neutral, 0 negative. Automated summary. Set ANTHROPIC_API_KEY to get a written briefing.",
   "brand": [
-    "Aktieselskabet Schouw & Co. Faces DKK 119M Fine in BioMar Chile Case",
-    "Skretting y Biomar: TLDC sanciona con multa de 42,5 millones de dólares a dos productoras de alimentos para salmones por colusión",
-    "Un tribunal impone a BioMar Chile una multa de unos 119 millones DKK en un caso de competencia, según Schouw & Co."
+    "Colusión en la industria del salmón: TDLC multa a Biomar y Skretting con US$42,5 millones por fijar precios",
+    "Multaron con US$42,5 millones a empresas Skretting y Biomar por colusión en alimento para salmones",
+    "Skretting, BioMar hit with $42.5m in fines in Chilean salmon feed price-fixing case"
   ],
   "competitors": [
-    "Skretting: 7 mentions",
+    "Skretting: 5 mentions",
     "Vitapro: 1 mentions"
   ],
-  "watch": [
-    "Aktieselskabet Schouw & Co. Faces DKK 119M Fine in BioMar Chile Case"
-  ],
+  "watch": [],
   "cite": [
-    "7917b5c75210ef86"
+    "68193a673145c69c"
   ],
   "method": "automatic"
 }
