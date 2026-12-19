@@ -1,30 +1,27 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T17:22:58+00:00",
+  "generated_at": "2026-12-19T21:43:50+00:00",
   "counts_24h": {
-    "BioMar": 5,
-    "Skretting": 5,
-    "Vitapro": 1
+    "BioMar": 1,
+    "Skretting": 1
   },
   "counts_prev_7d": {
-    "Skretting": 17,
-    "BioMar": 10,
-    "Aller Aqua": 4
+    "Skretting": 21,
+    "BioMar": 14,
+    "Aller Aqua": 4,
+    "Vitapro": 1
   },
-  "headline": "5 BioMar mentions in the last 24 hours (7-day daily average 1.4).",
-  "summary": "Tone of BioMar coverage: 0 positive, 5 neutral, 0 negative. Automated summary. Set ANTHROPIC_API_KEY to get a written briefing.",
+  "headline": "1 BioMar mentions in the last 24 hours (7-day daily average 2.0).",
+  "summary": "Tone of BioMar coverage: 0 positive, 1 neutral, 0 negative. Automated summary. Set ANTHROPIC_API_KEY to get a written briefing.",
   "brand": [
-    "Colusión en la industria del salmón: TDLC multa a Biomar y Skretting con US$42,5 millones por fijar precios",
-    "Multaron con US$42,5 millones a empresas Skretting y Biomar por colusión en alimento para salmones",
-    "Skretting, BioMar hit with $42.5m in fines in Chilean salmon feed price-fixing case"
+    "Multaron con US$42,5 millones a empresas Skretting y Biomar por colusión en alimento para salmones"
   ],
   "competitors": [
-    "Skretting: 5 mentions",
-    "Vitapro: 1 mentions"
+    "Skretting: 1 mentions"
   ],
   "watch": [],
   "cite": [
-    "68193a673145c69c"
+    "6c087612833b84fd"
   ],
   "method": "automatic"
 }
