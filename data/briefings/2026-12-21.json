@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T05:53:47+00:00",
+  "counts_24h": {
+    "BioMar": 2,
+    "Skretting": 1,
+    "Cargill Aqua Nutrition": 1
+  },
+  "counts_prev_7d": {
+    "Skretting": 22,
+    "BioMar": 15,
+    "Aller Aqua": 4,
+    "Vitapro": 1
+  },
+  "headline": "2 BioMar mentions in the last 24 hours (7-day daily average 2.1).",
+  "summary": "Tone of BioMar coverage: 0 positive, 2 neutral, 0 negative. Automated summary. Set ANTHROPIC_API_KEY to get a written briefing.",
+  "brand": [
+    "BioMar Group A/S(CPSE: BIOMAR) added to S&P Global BMI Index",
+    "Fôrgiganter bøtelagt for omfattende prisfiksing"
+  ],
+  "competitors": [
+    "Skretting: 1 mentions",
+    "Cargill Aqua Nutrition: 1 mentions"
+  ],
+  "watch": [],
+  "cite": [
+    "4f958cb4dd726362"
+  ],
+  "method": "automatic"
+}
