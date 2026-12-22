@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T00:51:50+00:00",
+  "counts_24h": {
+    "BioMar": 9,
+    "Skretting": 7,
+    "Cargill Aqua Nutrition": 2
+  },
+  "counts_prev_7d": {
+    "Skretting": 23,
+    "BioMar": 16,
+    "Aller Aqua": 4,
+    "Vitapro": 1,
+    "Cargill Aqua Nutrition": 1
+  },
+  "headline": "9 BioMar mentions in the last 24 hours (7-day daily average 2.3).",
+  "summary": "Tone of BioMar coverage: 1 positive, 6 neutral, 2 negative. Automated summary. Set ANTHROPIC_API_KEY to get a written briefing.",
+  "brand": [
+    "Skretting and BioMar fined $42.5 million over decade-long salmon feed cartel",
+    "Feed producers fined millions for price fixing in Chile",
+    "BioMar niega haber participado en una colusión y afirma que apelará al fallo del TDLC"
+  ],
+  "competitors": [
+    "Skretting: 7 mentions",
+    "Cargill Aqua Nutrition: 2 mentions"
+  ],
+  "watch": [
+    "Skretting and BioMar fined $42.5 million over decade-long salmon feed cartel",
+    "Feed producers fined millions for price fixing in Chile"
+  ],
+  "cite": [
+    "36c81df1881f3bd7"
+  ],
+  "method": "automatic"
+}
