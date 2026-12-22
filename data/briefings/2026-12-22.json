@@ -1,35 +1,32 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T00:51:50+00:00",
+  "generated_at": "2026-12-22T14:16:12+00:00",
   "counts_24h": {
-    "BioMar": 9,
-    "Skretting": 7,
-    "Cargill Aqua Nutrition": 2
+    "BioMar": 6,
+    "Skretting": 2
   },
   "counts_prev_7d": {
-    "Skretting": 23,
-    "BioMar": 16,
+    "Skretting": 26,
+    "BioMar": 23,
     "Aller Aqua": 4,
-    "Vitapro": 1,
-    "Cargill Aqua Nutrition": 1
+    "Cargill Aqua Nutrition": 3,
+    "Vitapro": 1
   },
-  "headline": "9 BioMar mentions in the last 24 hours (7-day daily average 2.3).",
-  "summary": "Tone of BioMar coverage: 1 positive, 6 neutral, 2 negative. Automated summary. Set ANTHROPIC_API_KEY to get a written briefing.",
+  "headline": "6 BioMar mentions in the last 24 hours (7-day daily average 3.3).",
+  "summary": "Tone of BioMar coverage: 0 positive, 5 neutral, 1 negative. Automated summary. Set ANTHROPIC_API_KEY to get a written briefing.",
   "brand": [
-    "Skretting and BioMar fined $42.5 million over decade-long salmon feed cartel",
-    "Feed producers fined millions for price fixing in Chile",
-    "BioMar niega haber participado en una colusión y afirma que apelará al fallo del TDLC"
+    "BioMar Chile plans to appeal against price-fixing conviction and $17m fine",
+    "BioMar niega haber participado en una colusión y afirma que apelará al fallo del TDLC",
+    "(+) Vil trolig anke millionbot"
   ],
   "competitors": [
-    "Skretting: 7 mentions",
-    "Cargill Aqua Nutrition: 2 mentions"
+    "Skretting: 2 mentions"
   ],
   "watch": [
-    "Skretting and BioMar fined $42.5 million over decade-long salmon feed cartel",
-    "Feed producers fined millions for price fixing in Chile"
+    "BioMar Chile plans to appeal against price-fixing conviction and $17m fine"
   ],
   "cite": [
-    "36c81df1881f3bd7"
+    "02bcd8b97a8f0ae8"
   ],
   "method": "automatic"
 }
