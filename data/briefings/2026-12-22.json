@@ -1,26 +1,25 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T14:16:12+00:00",
+  "generated_at": "2026-12-22T23:26:57+00:00",
   "counts_24h": {
-    "BioMar": 6,
-    "Skretting": 2
+    "BioMar": 2,
+    "Cargill Aqua Nutrition": 1
   },
   "counts_prev_7d": {
-    "Skretting": 26,
-    "BioMar": 23,
+    "Skretting": 28,
+    "BioMar": 27,
     "Aller Aqua": 4,
     "Cargill Aqua Nutrition": 3,
     "Vitapro": 1
   },
-  "headline": "6 BioMar mentions in the last 24 hours (7-day daily average 3.3).",
-  "summary": "Tone of BioMar coverage: 0 positive, 5 neutral, 1 negative. Automated summary. Set ANTHROPIC_API_KEY to get a written briefing.",
+  "headline": "2 BioMar mentions in the last 24 hours (7-day daily average 3.9).",
+  "summary": "Tone of BioMar coverage: 0 positive, 1 neutral, 1 negative. Automated summary. Set ANTHROPIC_API_KEY to get a written briefing.",
   "brand": [
     "BioMar Chile plans to appeal against price-fixing conviction and $17m fine",
-    "BioMar niega haber participado en una colusión y afirma que apelará al fallo del TDLC",
     "(+) Vil trolig anke millionbot"
   ],
   "competitors": [
-    "Skretting: 2 mentions"
+    "Cargill Aqua Nutrition: 1 mentions"
   ],
   "watch": [
     "BioMar Chile plans to appeal against price-fixing conviction and $17m fine"
