@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T06:50:46+00:00",
+  "counts_24h": {
+    "Skretting": 1
+  },
+  "counts_prev_7d": {
+    "BioMar": 5,
+    "Skretting": 5,
+    "Cargill Aqua Nutrition": 2,
+    "Mowi Feed": 1
+  },
+  "headline": "No new BioMar coverage in the last 24 hours.",
+  "summary": "Tone of BioMar coverage: 0 positive, 0 neutral, 0 negative. Automated summary. Set ANTHROPIC_API_KEY to get a written briefing.",
+  "brand": [],
+  "competitors": [
+    "Skretting: 1 mentions"
+  ],
+  "watch": [],
+  "cite": [
+    "192f3c79b45d368b"
+  ],
+  "method": "automatic"
+}
